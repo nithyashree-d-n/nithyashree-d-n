@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="100%" role="img" aria-label="Explorer's Atlas RPG Quest Card for nithyashree-d-n">
   <defs>
     <linearGradient id="xp-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2DD4BF"/>
-      <stop offset="60%" stop-color="#FBBF24"/>
-      <stop offset="100%" stop-color="#FB7185"/>
+      <stop offset="0%" stop-color="#4FB3A9"/>
+      <stop offset="60%" stop-color="#F2B84B"/>
+      <stop offset="100%" stop-color="#E06D44"/>
     </linearGradient>
     <clipPath id="lang-clip-dark">
       <rect x="0" y="0" width="400" height="10" rx="5"/>
@@ -11,83 +11,83 @@
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
-      .title { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 800; fill: #E6EDF3; }
-      .muted { font-family: 'Segoe UI', -apple-system, sans-serif; fill: #8B949E; }
-      .stat-val { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 22px; font-weight: 700; fill: #E6EDF3; }
-      .stat-lbl { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 10.5px; letter-spacing: 0.8px; fill: #8B949E; }
+      .title { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 800; fill: #FBF3E4; }
+      .muted { font-family: 'Segoe UI', -apple-system, sans-serif; fill: #C9B79C; }
+      .stat-val { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 22px; font-weight: 700; fill: #FBF3E4; }
+      .stat-lbl { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 10.5px; letter-spacing: 0.8px; fill: #C9B79C; }
     </style>
   </defs>
 
   <!-- Outer Card -->
-  <rect x="1" y="1" width="918" height="263" rx="16" fill="#0D1117" stroke="#2B3A4A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="263" rx="16" fill="#14100C" stroke="#6B5030" stroke-width="1.5"/>
   <rect x="1" y="1" width="918" height="4" rx="2" fill="url(#xp-grad-dark)"/>
 
   <!-- Left Panel: Explorer Status & XP -->
   <g transform="translate(28, 30)">
-    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#2DD4BF" letter-spacing="1.4">&#x25C8; EXPLORER STATUS CARD</text>
-    <text class="title" x="0" y="42" font-size="23">Level 4 &#x00B7; <tspan fill="#FBBF24">Field Scout</tspan></text>
+    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#4FB3A9" letter-spacing="1.4">&#x25C8; EXPLORER STATUS CARD</text>
+    <text class="title" x="0" y="42" font-size="23">Level 4 &#x00B7; <tspan fill="#F2B84B">Field Scout</tspan></text>
     <text class="muted" x="0" y="64" font-size="13">Class: Software &#x00D7; Data &amp; AI Developer</text>
 
     <!-- XP Progress Bar -->
     <g transform="translate(0, 82)">
-      <text class="mono" x="0" y="0" font-size="11.5" fill="#8B949E">TOTAL XP: <tspan fill="#E6EDF3" font-weight="700">1,805</tspan></text>
-      <text class="mono" x="390" y="0" font-size="11.5" fill="#2DD4BF" text-anchor="end">305 / 500 to LVL 5</text>
-      <rect x="0" y="10" width="390" height="12" rx="6" fill="#21262D"/>
+      <text class="mono" x="0" y="0" font-size="11.5" fill="#C9B79C">TOTAL XP: <tspan fill="#FBF3E4" font-weight="700">1,805</tspan></text>
+      <text class="mono" x="390" y="0" font-size="11.5" fill="#4FB3A9" text-anchor="end">305 / 500 to LVL 5</text>
+      <rect x="0" y="10" width="390" height="12" rx="6" fill="#2D231A"/>
       <rect x="0" y="10" width="238" height="12" rx="6" fill="url(#xp-grad-dark)"/>
     </g>
 
     <!-- 4 Stat Tiles -->
     <g transform="translate(0, 128)">
-      <rect x="0" y="0" width="90" height="62" rx="10" fill="#161B22" stroke="#2B3A4A"/>
-      <text class="stat-val" x="45" y="30" text-anchor="middle" fill="#2DD4BF">11</text>
+      <rect x="0" y="0" width="90" height="62" rx="10" fill="#1F1812" stroke="#6B5030"/>
+      <text class="stat-val" x="45" y="30" text-anchor="middle" fill="#4FB3A9">11</text>
       <text class="stat-lbl" x="45" y="48" text-anchor="middle">REPOS</text>
 
-      <rect x="100" y="0" width="90" height="62" rx="10" fill="#161B22" stroke="#2B3A4A"/>
-      <text class="stat-val" x="145" y="30" text-anchor="middle" fill="#FBBF24">4</text>
+      <rect x="100" y="0" width="90" height="62" rx="10" fill="#1F1812" stroke="#6B5030"/>
+      <text class="stat-val" x="145" y="30" text-anchor="middle" fill="#F2B84B">4</text>
       <text class="stat-lbl" x="145" y="48" text-anchor="middle">LANGUAGES</text>
 
-      <rect x="200" y="0" width="90" height="62" rx="10" fill="#161B22" stroke="#2B3A4A"/>
-      <text class="stat-val" x="245" y="30" text-anchor="middle" fill="#FB7185">0</text>
+      <rect x="200" y="0" width="90" height="62" rx="10" fill="#1F1812" stroke="#6B5030"/>
+      <text class="stat-val" x="245" y="30" text-anchor="middle" fill="#E06D44">0</text>
       <text class="stat-lbl" x="245" y="48" text-anchor="middle">STARS</text>
 
-      <rect x="300" y="0" width="90" height="62" rx="10" fill="#161B22" stroke="#2B3A4A"/>
+      <rect x="300" y="0" width="90" height="62" rx="10" fill="#1F1812" stroke="#6B5030"/>
       <text class="stat-val" x="345" y="30" text-anchor="middle">5</text>
       <text class="stat-lbl" x="345" y="48" text-anchor="middle">FOLLOWERS</text>
     </g>
 
-    <text class="mono" x="0" y="214" font-size="10.5" fill="#8B949E">FOCUS: FULL-STACK &#x00B7; AI &#x00B7; DATA &#x00B7; ROBOTICS</text>
+    <text class="mono" x="0" y="214" font-size="10.5" fill="#C9B79C">FOCUS: FULL-STACK &#x00B7; AI &#x00B7; DATA &#x00B7; ROBOTICS</text>
   </g>
 
   <!-- Vertical Divider -->
-  <line x1="454" y1="30" x2="454" y2="236" stroke="#2B3A4A" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="454" y1="30" x2="454" y2="236" stroke="#6B5030" stroke-width="1.2" stroke-dasharray="4 4"/>
 
   <!-- Right Panel: Developer Loadout & Top Languages -->
   <g transform="translate(486, 30)">
-    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#FBBF24" letter-spacing="1.4">&#x25C8; DEVELOPER LOADOUT &amp; TECH MIX</text>
+    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#F2B84B" letter-spacing="1.4">&#x25C8; DEVELOPER LOADOUT &amp; TECH MIX</text>
 
     <!-- Focus Badges -->
     <g transform="translate(0, 28)">
-      <rect x="0" y="0" width="194" height="54" rx="10" fill="#111A24" stroke="#2DD4BF" stroke-opacity="0.45"/>
-      <text class="mono" x="14" y="21" font-size="10.5" fill="#2DD4BF">PRIMARY STACK</text>
+      <rect x="0" y="0" width="194" height="54" rx="10" fill="#1C1610" stroke="#4FB3A9" stroke-opacity="0.45"/>
+      <text class="mono" x="14" y="21" font-size="10.5" fill="#4FB3A9">PRIMARY STACK</text>
       <text class="title" x="14" y="42" font-size="15">Python &#x00B7; TS &#x00B7; JS</text>
 
-      <rect x="206" y="0" width="194" height="54" rx="10" fill="#111A24" stroke="#FBBF24" stroke-opacity="0.45"/>
-      <text class="mono" x="220" y="21" font-size="10.5" fill="#FBBF24">TOTAL FORKS</text>
+      <rect x="206" y="0" width="194" height="54" rx="10" fill="#1C1610" stroke="#F2B84B" stroke-opacity="0.45"/>
+      <text class="mono" x="220" y="21" font-size="10.5" fill="#F2B84B">TOTAL FORKS</text>
       <text class="title" x="220" y="42" font-size="16">0 <tspan class="muted" font-size="11" font-weight="400">across repos</tspan></text>
     </g>
 
     <!-- Language Distribution -->
     <g transform="translate(0, 102)">
-      <text class="mono" x="0" y="0" font-size="11" fill="#8B949E">PUBLIC REPOSITORY LANGUAGES</text>
+      <text class="mono" x="0" y="0" font-size="11" fill="#C9B79C">PUBLIC REPOSITORY LANGUAGES</text>
       <g transform="translate(0, 12)" clip-path="url(#lang-clip-dark)">
-        <rect x="0" y="0" width="400" height="10" fill="#21262D"/>
+        <rect x="0" y="0" width="400" height="10" fill="#2D231A"/>
         <rect x="0" y="0" width="180" height="10" fill="#3572A5"/><rect x="180" y="0" width="144" height="10" fill="#F1E05A"/><rect x="324" y="0" width="36" height="10" fill="#E34C26"/><rect x="360" y="0" width="40" height="10" fill="#3178C6"/>
       </g>
       <g transform="translate(0, 36)">
-        <g transform="translate(0, 0)"><circle cx="5" cy="5" r="4.5" fill="#3572A5"/><text x="16" y="9" class="muted" font-size="12.5">Python <tspan fill="#E6EDF3" font-weight="700">45%</tspan></text></g><g transform="translate(204, 0)"><circle cx="5" cy="5" r="4.5" fill="#F1E05A"/><text x="16" y="9" class="muted" font-size="12.5">JavaScript <tspan fill="#E6EDF3" font-weight="700">36%</tspan></text></g><g transform="translate(0, 24)"><circle cx="5" cy="5" r="4.5" fill="#E34C26"/><text x="16" y="9" class="muted" font-size="12.5">HTML <tspan fill="#E6EDF3" font-weight="700">9%</tspan></text></g><g transform="translate(204, 24)"><circle cx="5" cy="5" r="4.5" fill="#3178C6"/><text x="16" y="9" class="muted" font-size="12.5">TypeScript <tspan fill="#E6EDF3" font-weight="700">9%</tspan></text></g>
+        <g transform="translate(0, 0)"><circle cx="5" cy="5" r="4.5" fill="#3572A5"/><text x="16" y="9" class="muted" font-size="12.5">Python <tspan fill="#FBF3E4" font-weight="700">45%</tspan></text></g><g transform="translate(204, 0)"><circle cx="5" cy="5" r="4.5" fill="#F1E05A"/><text x="16" y="9" class="muted" font-size="12.5">JavaScript <tspan fill="#FBF3E4" font-weight="700">36%</tspan></text></g><g transform="translate(0, 24)"><circle cx="5" cy="5" r="4.5" fill="#E34C26"/><text x="16" y="9" class="muted" font-size="12.5">HTML <tspan fill="#FBF3E4" font-weight="700">9%</tspan></text></g><g transform="translate(204, 24)"><circle cx="5" cy="5" r="4.5" fill="#3178C6"/><text x="16" y="9" class="muted" font-size="12.5">TypeScript <tspan fill="#FBF3E4" font-weight="700">9%</tspan></text></g>
       </g>
     </g>
 
-    <text class="mono" x="400" y="214" font-size="10.5" fill="#8B949E" text-anchor="end">SINCE 2025-04-19 &#x00B7; UPDATED 2026-12-23</text>
+    <text class="mono" x="400" y="214" font-size="10.5" fill="#C9B79C" text-anchor="end">SINCE 2025-04-19 &#x00B7; UPDATED 2026-12-23</text>
   </g>
 </svg>

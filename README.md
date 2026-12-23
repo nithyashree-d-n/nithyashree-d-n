@@ -7,16 +7,16 @@
 
   <!-- Adaptive Typing Tagline -->
   <a href="https://github.com/nithyashree-d-n">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1100&color=2DD4BF&center=true&vCenter=true&width=720&height=46&lines=Curious+mind.+Constant+learner.+Builder+by+nature.;Software+%C3%97+Data+%26+AI+%7C+Full-Stack+%C2%B7+Robotics;Exploring+code%2C+data%2C+systems+%26+new+ideas" alt="Typing Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3200&pause=1100&color=F2B84B&center=true&vCenter=true&width=720&height=46&lines=Curious+mind.+Constant+learner.+Builder+by+nature.;Software+%C3%97+Data+%26+AI+%7C+Full-Stack+%C2%B7+Robotics;Exploring+code%2C+data%2C+systems+%26+new+ideas" alt="Typing Tagline" />
   </a>
 
   <p align="center">
     <a href="mailto:nithyashreedn.213@gmail.com">
-      <img src="https://img.shields.io/badge/Email-nithyashreedn.213%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-nithyashreedn.213%40gmail.com-0F665E?style=for-the-badge&logo=gmail&logoColor=FBF3E4" alt="Email" />
     </a>
     &nbsp;
     <a href="https://github.com/nithyashree-d-n?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore-Repositories-D97706?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+      <img src="https://img.shields.io/badge/Explore-Repositories-9A5B00?style=for-the-badge&logo=github&logoColor=FBF3E4" alt="Repositories" />
     </a>
   </p>
 
@@ -115,7 +115,7 @@
   </p>
   <p>
     <a href="mailto:nithyashreedn.213@gmail.com">
-      <img src="https://img.shields.io/badge/Say_Hello-nithyashreedn.213%40gmail.com-0D9488?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Say_Hello-nithyashreedn.213%40gmail.com-9E3317?style=flat-square&logo=gmail&logoColor=FBF3E4" alt="Email" />
     </a>
   </p>
 </div>
