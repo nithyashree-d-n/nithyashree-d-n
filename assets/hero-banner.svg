@@ -106,13 +106,13 @@
     <!-- Status Pills -->
     <g transform="translate(0, 126)">
       <rect class="pill-bg" x="0" y="0" width="154" height="30" rx="15"/>
-      <text class="pill-text" x="77" y="19" text-anchor="middle">BE CSE &#x00B7; JNNCE</text>
+      <text class="pill-text" x="77" y="19" text-anchor="middle">FULL-STACK DEV</text>
 
       <rect class="pill-bg-gold" x="166" y="0" width="176" height="30" rx="15"/>
-      <text class="pill-text" x="254" y="19" text-anchor="middle">BS DS &#x00B7; IIT MADRAS</text>
+      <text class="pill-text" x="254" y="19" text-anchor="middle">AI &amp; DATA SCIENCE</text>
 
       <rect class="pill-bg-coral" x="354" y="0" width="166" height="30" rx="15"/>
-      <text class="pill-text" x="437" y="19" text-anchor="middle">KARNATAKA &#x00B7; IN</text>
+      <text class="pill-text" x="437" y="19" text-anchor="middle">OPEN BUILDER</text>
     </g>
   </g>
 
@@ -152,5 +152,5 @@
   </g>
 
   <!-- Subtle Footer Coordinates -->
-  <text class="coord-text" x="1132" y="258" text-anchor="end">13.9299&#x00B0; N &#x00B7; 75.5681&#x00B0; E  |  ATLAS v1.0</text>
+  <text class="coord-text" x="1132" y="258" text-anchor="end">SOFTWARE  &#x00B7;  DATA  &#x00B7;  AI  |  ATLAS v1.0</text>
 </svg>

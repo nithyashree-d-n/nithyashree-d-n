@@ -208,7 +208,7 @@ def render_svg(stats: dict, theme_name: str) -> str:
   <g transform="translate(28, 30)">
     <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="{t['teal']}" letter-spacing="1.4">&#x25C8; EXPLORER STATUS CARD</text>
     <text class="title" x="0" y="42" font-size="23">Level {stats['level']} &#x00B7; <tspan fill="{t['gold']}">{rank_esc}</tspan></text>
-    <text class="muted" x="0" y="64" font-size="13">Class: Dual-Degree Builder (BE CSE &#x00D7; BS Data Science)</text>
+    <text class="muted" x="0" y="64" font-size="13">Class: Software &#x00D7; Data &amp; AI Developer</text>
 
     <!-- XP Progress Bar -->
     <g transform="translate(0, 82)">
@@ -237,25 +237,25 @@ def render_svg(stats: dict, theme_name: str) -> str:
       <text class="stat-lbl" x="345" y="48" text-anchor="middle">FOLLOWERS</text>
     </g>
 
-    <text class="mono" x="0" y="214" font-size="10.5" fill="{t['muted']}">GUILD: IIT MADRAS BS &#x00B7; JNNCE CSE &#x00B7; IEEE</text>
+    <text class="mono" x="0" y="214" font-size="10.5" fill="{t['muted']}">FOCUS: FULL-STACK &#x00B7; AI &#x00B7; DATA &#x00B7; ROBOTICS</text>
   </g>
 
   <!-- Vertical Divider -->
   <line x1="454" y1="30" x2="454" y2="236" stroke="{t['border']}" stroke-width="1.2" stroke-dasharray="4 4"/>
 
-  <!-- Right Panel: Academic Loadout & Top Languages -->
+  <!-- Right Panel: Developer Loadout & Top Languages -->
   <g transform="translate(486, 30)">
-    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="{t['gold']}" letter-spacing="1.4">&#x25C8; DUAL-DEGREE STATS &amp; TECH MIX</text>
+    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="{t['gold']}" letter-spacing="1.4">&#x25C8; DEVELOPER LOADOUT &amp; TECH MIX</text>
 
-    <!-- Academic GPA Badges -->
+    <!-- Focus Badges -->
     <g transform="translate(0, 28)">
       <rect x="0" y="0" width="194" height="54" rx="10" fill="{t['chip_bg']}" stroke="{t['teal']}" stroke-opacity="0.45"/>
-      <text class="mono" x="14" y="21" font-size="10.5" fill="{t['teal']}">BE CSE &#x00B7; JNNCE</text>
-      <text class="title" x="14" y="42" font-size="16">CGPA 9.28 <tspan class="muted" font-size="11" font-weight="400">/ 10</tspan></text>
+      <text class="mono" x="14" y="21" font-size="10.5" fill="{t['teal']}">PRIMARY STACK</text>
+      <text class="title" x="14" y="42" font-size="15">Python &#x00B7; TS &#x00B7; JS</text>
 
       <rect x="206" y="0" width="194" height="54" rx="10" fill="{t['chip_bg']}" stroke="{t['gold']}" stroke-opacity="0.45"/>
-      <text class="mono" x="220" y="21" font-size="10.5" fill="{t['gold']}">BS DS &#x00B7; IIT MADRAS</text>
-      <text class="title" x="220" y="42" font-size="16">CGPA 8.64 <tspan class="muted" font-size="11" font-weight="400">/ 10</tspan></text>
+      <text class="mono" x="220" y="21" font-size="10.5" fill="{t['gold']}">TOTAL FORKS</text>
+      <text class="title" x="220" y="42" font-size="16">{stats['total_forks']} <tspan class="muted" font-size="11" font-weight="400">across repos</tspan></text>
     </g>
 
     <!-- Language Distribution -->
