@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="100%" role="img" aria-label="Explorer's Atlas RPG Quest Card for nithyashree-d-n">
+  <defs>
+    <linearGradient id="xp-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="60%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <clipPath id="lang-clip-light">
+      <rect x="0" y="0" width="400" height="10" rx="5"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+      .title { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 800; fill: #0F172A; }
+      .muted { font-family: 'Segoe UI', -apple-system, sans-serif; fill: #475569; }
+      .stat-val { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .stat-lbl { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 10.5px; letter-spacing: 0.8px; fill: #475569; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="918" height="263" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="4" rx="2" fill="url(#xp-grad-light)"/>
+
+  <!-- Left Panel: Explorer Status & XP -->
+  <g transform="translate(28, 30)">
+    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#0D9488" letter-spacing="1.4">&#x25C8; EXPLORER STATUS CARD</text>
+    <text class="title" x="0" y="42" font-size="23">Level 4 &#x00B7; <tspan fill="#D97706">Field Scout</tspan></text>
+    <text class="muted" x="0" y="64" font-size="13">Class: Dual-Degree Builder (BE CSE &#x00D7; BS Data Science)</text>
+
+    <!-- XP Progress Bar -->
+    <g transform="translate(0, 82)">
+      <text class="mono" x="0" y="0" font-size="11.5" fill="#475569">TOTAL XP: <tspan fill="#0F172A" font-weight="700">1,805</tspan></text>
+      <text class="mono" x="390" y="0" font-size="11.5" fill="#0D9488" text-anchor="end">305 / 500 to LVL 5</text>
+      <rect x="0" y="10" width="390" height="12" rx="6" fill="#E2E8F0"/>
+      <rect x="0" y="10" width="238" height="12" rx="6" fill="url(#xp-grad-light)"/>
+    </g>
+
+    <!-- 4 Stat Tiles -->
+    <g transform="translate(0, 128)">
+      <rect x="0" y="0" width="90" height="62" rx="10" fill="#F4F9F9" stroke="#CBD5E1"/>
+      <text class="stat-val" x="45" y="30" text-anchor="middle" fill="#0D9488">11</text>
+      <text class="stat-lbl" x="45" y="48" text-anchor="middle">REPOS</text>
+
+      <rect x="100" y="0" width="90" height="62" rx="10" fill="#F4F9F9" stroke="#CBD5E1"/>
+      <text class="stat-val" x="145" y="30" text-anchor="middle" fill="#D97706">4</text>
+      <text class="stat-lbl" x="145" y="48" text-anchor="middle">LANGUAGES</text>
+
+      <rect x="200" y="0" width="90" height="62" rx="10" fill="#F4F9F9" stroke="#CBD5E1"/>
+      <text class="stat-val" x="245" y="30" text-anchor="middle" fill="#E11D48">0</text>
+      <text class="stat-lbl" x="245" y="48" text-anchor="middle">STARS</text>
+
+      <rect x="300" y="0" width="90" height="62" rx="10" fill="#F4F9F9" stroke="#CBD5E1"/>
+      <text class="stat-val" x="345" y="30" text-anchor="middle">5</text>
+      <text class="stat-lbl" x="345" y="48" text-anchor="middle">FOLLOWERS</text>
+    </g>
+
+    <text class="mono" x="0" y="214" font-size="10.5" fill="#475569">GUILD: IIT MADRAS BS &#x00B7; JNNCE CSE &#x00B7; IEEE</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="454" y1="30" x2="454" y2="236" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- Right Panel: Academic Loadout & Top Languages -->
+  <g transform="translate(486, 30)">
+    <text class="mono" x="0" y="12" font-size="11.5" font-weight="700" fill="#D97706" letter-spacing="1.4">&#x25C8; DUAL-DEGREE STATS &amp; TECH MIX</text>
+
+    <!-- Academic GPA Badges -->
+    <g transform="translate(0, 28)">
+      <rect x="0" y="0" width="194" height="54" rx="10" fill="#ECFDF5" stroke="#0D9488" stroke-opacity="0.45"/>
+      <text class="mono" x="14" y="21" font-size="10.5" fill="#0D9488">BE CSE &#x00B7; JNNCE</text>
+      <text class="title" x="14" y="42" font-size="16">CGPA 9.28 <tspan class="muted" font-size="11" font-weight="400">/ 10</tspan></text>
+
+      <rect x="206" y="0" width="194" height="54" rx="10" fill="#ECFDF5" stroke="#D97706" stroke-opacity="0.45"/>
+      <text class="mono" x="220" y="21" font-size="10.5" fill="#D97706">BS DS &#x00B7; IIT MADRAS</text>
+      <text class="title" x="220" y="42" font-size="16">CGPA 8.64 <tspan class="muted" font-size="11" font-weight="400">/ 10</tspan></text>
+    </g>
+
+    <!-- Language Distribution -->
+    <g transform="translate(0, 102)">
+      <text class="mono" x="0" y="0" font-size="11" fill="#475569">PUBLIC REPOSITORY LANGUAGES</text>
+      <g transform="translate(0, 12)" clip-path="url(#lang-clip-light)">
+        <rect x="0" y="0" width="400" height="10" fill="#E2E8F0"/>
+        <rect x="0" y="0" width="160" height="10" fill="#F1E05A"/><rect x="160" y="0" width="160" height="10" fill="#3572A5"/><rect x="320" y="0" width="40" height="10" fill="#E34C26"/><rect x="360" y="0" width="40" height="10" fill="#3178C6"/>
+      </g>
+      <g transform="translate(0, 36)">
+        <g transform="translate(0, 0)"><circle cx="5" cy="5" r="4.5" fill="#F1E05A"/><text x="16" y="9" class="muted" font-size="12.5">JavaScript <tspan fill="#0F172A" font-weight="700">40%</tspan></text></g><g transform="translate(204, 0)"><circle cx="5" cy="5" r="4.5" fill="#3572A5"/><text x="16" y="9" class="muted" font-size="12.5">Python <tspan fill="#0F172A" font-weight="700">40%</tspan></text></g><g transform="translate(0, 24)"><circle cx="5" cy="5" r="4.5" fill="#E34C26"/><text x="16" y="9" class="muted" font-size="12.5">HTML <tspan fill="#0F172A" font-weight="700">10%</tspan></text></g><g transform="translate(204, 24)"><circle cx="5" cy="5" r="4.5" fill="#3178C6"/><text x="16" y="9" class="muted" font-size="12.5">TypeScript <tspan fill="#0F172A" font-weight="700">10%</tspan></text></g>
+      </g>
+    </g>
+
+    <text class="mono" x="400" y="214" font-size="10.5" fill="#475569" text-anchor="end">SINCE 2025-04-19 &#x00B7; UPDATED 2026-12-23</text>
+  </g>
+</svg>

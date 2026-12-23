@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Nithyashree D N - The Explorer's Atlas">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="52%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0f1f24"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="55%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="teal-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold-glow" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="atlas-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2DD4BF" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .banner-bg { fill: url(#bg-dark); }
+      .grid-layer { fill: url(#atlas-grid); }
+      .contour { fill: none; stroke: #2DD4BF; stroke-opacity: 0.14; stroke-width: 1.3; }
+      .contour-gold { fill: none; stroke: #FBBF24; stroke-opacity: 0.16; stroke-width: 1.2; stroke-dasharray: 6 7; }
+      .route { fill: none; stroke: #FBBF24; stroke-width: 1.8; stroke-dasharray: 5 6; stroke-opacity: 0.7; }
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 46px; font-weight: 800; letter-spacing: 3px; fill: #E6EDF3; }
+      .subtitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 600; letter-spacing: 2.2px; fill: #9FB3C8; }
+      .kicker { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; fill: #2DD4BF; }
+      .pill-bg { fill: #161F2E; stroke: #2DD4BF; stroke-opacity: 0.35; stroke-width: 1; }
+      .pill-bg-gold { fill: #1E1C14; stroke: #FBBF24; stroke-opacity: 0.4; stroke-width: 1; }
+      .pill-bg-coral { fill: #23161B; stroke: #FB7185; stroke-opacity: 0.4; stroke-width: 1; }
+      .pill-text { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; font-size: 12px; font-weight: 600; fill: #E6EDF3; }
+      .compass-ring { fill: none; stroke: #2DD4BF; stroke-opacity: 0.38; }
+      .compass-ring-gold { fill: none; stroke: #FBBF24; stroke-opacity: 0.55; }
+      .compass-label { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 12px; font-weight: 700; fill: #FBBF24; text-anchor: middle; dominant-baseline: central; }
+      .coord-text { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 11px; fill: #8B949E; }
+      @media (prefers-color-scheme: light) {
+        .banner-bg { fill: #F4F9F9; }
+        .title { fill: #0F172A; }
+        .subtitle { fill: #475569; }
+        .kicker { fill: #0D9488; }
+        .contour { stroke: #0D9488; stroke-opacity: 0.16; }
+        .contour-gold { stroke: #D97706; stroke-opacity: 0.22; }
+        .route { stroke: #D97706; stroke-opacity: 0.75; }
+        .pill-bg { fill: #E6FFFA; stroke: #0D9488; stroke-opacity: 0.45; }
+        .pill-bg-gold { fill: #FEF3C7; stroke: #D97706; stroke-opacity: 0.5; }
+        .pill-bg-coral { fill: #FFE4E6; stroke: #E11D48; stroke-opacity: 0.45; }
+        .pill-text { fill: #0F172A; }
+        .compass-ring { stroke: #0D9488; stroke-opacity: 0.45; }
+        .compass-ring-gold { stroke: #D97706; stroke-opacity: 0.65; }
+        .compass-label { fill: #B45309; }
+        .coord-text { fill: #64748B; }
+      }
+      @keyframes slowSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .spin-group {
+        transform-origin: 990px 140px;
+        animation: slowSpin 48s linear infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; r: 3.5; }
+        50% { opacity: 1; r: 5; }
+      }
+      .waypoint { animation: pulse 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Rounded Card -->
+  <rect class="banner-bg" x="0" y="0" width="1200" height="280" rx="18"/>
+  <rect class="grid-layer" x="0" y="0" width="1200" height="280" rx="18"/>
+
+  <!-- Soft Corner Ambient Glows -->
+  <ellipse cx="180" cy="40" rx="340" ry="180" fill="url(#teal-glow)"/>
+  <ellipse cx="1010" cy="140" rx="280" ry="200" fill="url(#gold-glow)"/>
+
+  <!-- Top Accent Ribbon -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent-grad)" rx="2"/>
+
+  <!-- Topographic Contour Lines -->
+  <path class="contour" d="M -20 220 C 160 155, 290 255, 480 205 C 640 165, 760 250, 960 190 C 1060 160, 1140 185, 1220 150"/>
+  <path class="contour" d="M -20 245 C 190 190, 320 272, 520 230 C 680 195, 810 265, 1020 220 C 1100 202, 1160 218, 1220 195"/>
+  <path class="contour-gold" d="M -20 72 C 150 28, 300 95, 490 50 C 650 12, 790 88, 990 36"/>
+
+  <!-- Dotted Expedition Route & Waypoints -->
+  <path class="route" d="M 74 226 Q 210 196 340 226 T 615 214 T 870 148"/>
+  <circle cx="74" cy="226" r="4" fill="#2DD4BF"/>
+  <circle class="waypoint" cx="340" cy="226" r="4" fill="#FBBF24"/>
+  <circle class="waypoint" cx="615" cy="214" r="4" fill="#FB7185" style="animation-delay: 1.2s"/>
+
+  <!-- Subtle Card Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Left Content -->
+  <g transform="translate(68, 66)">
+    <text class="kicker" x="0" y="0">&#x25C8;  THE EXPLORER&#x27;S ATLAS  &#x00B7;  PLAYER LOG</text>
+    <text class="title" x="0" y="54">NITHYASHREE D N</text>
+    <rect x="0" y="70" width="380" height="3.5" rx="2" fill="url(#accent-grad)"/>
+    <text class="subtitle" x="0" y="102">CS &#x00D7; DATA SCIENCE  &#x00B7;  AI  &#x00B7;  FULL-STACK  &#x00B7;  ROBOTICS</text>
+
+    <!-- Status Pills -->
+    <g transform="translate(0, 126)">
+      <rect class="pill-bg" x="0" y="0" width="154" height="30" rx="15"/>
+      <text class="pill-text" x="77" y="19" text-anchor="middle">BE CSE &#x00B7; JNNCE</text>
+
+      <rect class="pill-bg-gold" x="166" y="0" width="176" height="30" rx="15"/>
+      <text class="pill-text" x="254" y="19" text-anchor="middle">BS DS &#x00B7; IIT MADRAS</text>
+
+      <rect class="pill-bg-coral" x="354" y="0" width="166" height="30" rx="15"/>
+      <text class="pill-text" x="437" y="19" text-anchor="middle">KARNATAKA &#x00B7; IN</text>
+    </g>
+  </g>
+
+  <!-- Right Compass Rose Emblem -->
+  <g>
+    <circle class="compass-ring" cx="990" cy="140" r="96" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <circle class="compass-ring-gold" cx="990" cy="140" r="76" stroke-width="1.5"/>
+    <circle class="compass-ring" cx="990" cy="140" r="52" stroke-width="1"/>
+
+    <!-- Cardinal Labels -->
+    <text class="compass-label" x="990" y="29">N</text>
+    <text class="compass-label" x="990" y="251">S</text>
+    <text class="compass-label" x="1102" y="140">E</text>
+    <text class="compass-label" x="878" y="140">W</text>
+
+    <!-- Gently Rotating Star & Needle -->
+    <g class="spin-group">
+      <!-- Diagonal minor points -->
+      <polygon points="990,140 946,96 978,128" fill="#2DD4BF" opacity="0.55"/>
+      <polygon points="990,140 1034,96 1002,128" fill="#2DD4BF" opacity="0.35"/>
+      <polygon points="990,140 1034,184 1002,152" fill="#2DD4BF" opacity="0.55"/>
+      <polygon points="990,140 946,184 978,152" fill="#2DD4BF" opacity="0.35"/>
+      <!-- Main 4-point compass star -->
+      <polygon points="990,62 1002,128 990,140" fill="#FB7185"/>
+      <polygon points="990,62 978,128 990,140" fill="#FBBF24"/>
+      <polygon points="990,218 1002,152 990,140" fill="#2DD4BF"/>
+      <polygon points="990,218 978,152 990,140" fill="#0D9488"/>
+      <polygon points="912,140 978,128 990,140" fill="#2DD4BF"/>
+      <polygon points="912,140 978,152 990,140" fill="#0D9488"/>
+      <polygon points="1068,140 1002,128 990,140" fill="#FBBF24"/>
+      <polygon points="1068,140 1002,152 990,140" fill="#D97706"/>
+    </g>
+
+    <!-- Center Pin -->
+    <circle cx="990" cy="140" r="8" fill="#0D1117" stroke="#FBBF24" stroke-width="2.5"/>
+    <circle cx="990" cy="140" r="3" fill="#2DD4BF"/>
+  </g>
+
+  <!-- Subtle Footer Coordinates -->
+  <text class="coord-text" x="1132" y="258" text-anchor="end">13.9299&#x00B0; N &#x00B7; 75.5681&#x00B0; E  |  ATLAS v1.0</text>
+</svg>

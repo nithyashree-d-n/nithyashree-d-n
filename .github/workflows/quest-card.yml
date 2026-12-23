@@ -1,0 +1,44 @@
+name: Update Explorer Quest Card
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate_quest_card.py"
+      - ".github/workflows/quest-card.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Explorer's Atlas Quest Card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_quest_card.py
+
+      - name: Commit updated SVG cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/quest-card-dark.svg assets/quest-card-light.svg
+          if git diff --cached --quiet; then
+            echo "Quest card unchanged."
+            exit 0
+          fi
+          git commit -m "chore(atlas): refresh Explorer Quest Card"
+          git push
